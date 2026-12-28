@@ -1,0 +1,4 @@
+{
+  "name": "Seti 文件图标（VS Code）",
+  "description": "把 VS Code 默认的 Seti 文件图标带到 Winc。在 Git 更改、文件树和标签页中，用蓝色 TS 区分普通文件，用橙色 TS 标记 .spec.ts 和 .test.ts。深浅主题共用一套配色。"
+}

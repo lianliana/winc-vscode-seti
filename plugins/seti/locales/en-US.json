@@ -1,0 +1,4 @@
+{
+  "name": "Seti File Icons (VS Code)",
+  "description": "Bring VS Code’s default Seti file icons to Winc. Spot orange .spec.ts and .test.ts files beside blue TypeScript files in Git changes, tabs and the file tree. One palette works on light and dark backgrounds."
+}

@@ -1,0 +1,11 @@
+*.zip
+Seti-*.html
+Seti-*.png
+/Seti-Local/
+/Follow Winc.command
+/palette.py
+/palettes.json
+/.venv/
+__pycache__/
+.DS_Store
+LICENSE-VSCode.txt
